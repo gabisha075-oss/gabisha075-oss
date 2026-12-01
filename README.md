@@ -3,7 +3,7 @@
 **Python Full Stack Developer** based in Chennai, Tamil Nadu. I build and deploy Django web apps with clean backend logic, role-based access and tested workflows.
 
 ## 🌐 My Portfolio
-**[gabisha075-oss.github.io](https://gabisha075-oss.github.io)**
+**[gabisha075-oss.github.io/gabisha075-oss](https://gabisha075-oss.github.io/gabisha075-oss/)**
 
 ## 🚀 Featured Projects
 
