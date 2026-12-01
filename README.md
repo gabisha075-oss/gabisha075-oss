@@ -1,28 +1,28 @@
+<img src="photo.jpg" alt="Abisha G" width="150" align="right">
+
 # Hi, I'm Abisha 👋
 
-**Python Full Stack Developer** based in Chennai, Tamil Nadu. I build and deploy Django web apps with clean backend logic, role-based access and tested workflows.
+**Python Full Stack Developer** from Chennai, Tamil Nadu. I build Django web apps and put them online, so you can open them and try them.
 
-## 🌐 My Portfolio
-**[gabisha075-oss.github.io/gabisha075-oss](https://gabisha075-oss.github.io/gabisha075-oss/)**
+Right now I'm doing my Python Full Stack course at BDreamz Global Solutions, and I'm looking for a Python / Django developer role in Chennai.
 
-## 🚀 Featured Projects
+[![Portfolio](https://img.shields.io/badge/Portfolio-open-2f5bea?style=for-the-badge)](https://gabisha075-oss.github.io/gabisha075-oss/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abisha-g-645010313)
+[![Email](https://img.shields.io/badge/Email-say%20hello-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabisha075@gmail.com)
 
-### [HerHub](https://github.com/gabisha075-oss/herhub)
-Django marketplace connecting women service providers (tailoring, mehndi, makeup, boutique) with local customers. Role-based auth, booking workflow with validations, reviews, search, filters and automated tests.
-🔗 [Live demo](https://abisha.pythonanywhere.com)
+<br clear="right">
 
-### Expense Tracker
-Django expense manager with secure login, budget limits, category filters, Matplotlib pie charts and PDF/Excel export.
-🔗 [Live demo](https://expense-tracker-enx2.onrender.com)
+## 🚀 What I've built
 
-## 🛠️ Tech Stack
-**Backend:** Python, Django, Flask, REST APIs, Django ORM
-**Frontend:** React, Vite, JavaScript, HTML5, CSS3, Bootstrap
-**Databases:** MySQL, SQLite
-**Data:** Pandas, NumPy, Matplotlib
-**Tools:** Git, GitHub, PythonAnywhere, Render
+| HerHub | Expense Tracker |
+|---|---|
+| A marketplace where women who offer local services (tailoring, mehndi, makeup, boutique) meet customers near them.<br><br>Customer, provider and admin accounts, a booking flow with validations, reviews, search and filters, and automated tests.<br><br>**Django, MySQL, Bootstrap**<br>[Live site](https://abisha.pythonanywhere.com) · [Code](https://github.com/gabisha075-oss/herhub) | Track income and spending, set a budget limit, filter by category, see a Matplotlib pie chart, and export PDF or Excel reports.<br><br>Secure login and full add, edit, delete.<br><br>**Django, MySQL, Matplotlib**<br>[Live site](https://expense-tracker-enx2.onrender.com) |
 
-## 📫 Connect with me
-[LinkedIn](https://www.linkedin.com/in/abisha-g-645010313) · gabisha075@gmail.com
+## 🛠️ What I work with
 
-*Open to Python Full Stack / Django / Backend Developer roles in Chennai.*
+![Tech stack](https://skillicons.dev/icons?i=py,django,flask,react,vite,js,html,css,bootstrap,mysql,sqlite,git,github&perline=13)
+
+Also: REST APIs, Django ORM, Pandas, NumPy, Matplotlib, PythonAnywhere, Render.
+
+## 📫 Let's talk
+If you have a Python, Django or full stack opening in Chennai, email me at gabisha075@gmail.com.
